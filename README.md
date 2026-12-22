@@ -5,13 +5,15 @@
 Simmons and Weiss (2016, Example 9.2, p. 32 of arXiv:1611.05899v1) imply that Gravgaard and Lee’s mixed sumset (Conjecture 2.8, §2.1, p. 9 of arXiv:2506.12513v2) covers exactly the irrational residues modulo one. We quantify the rational obstruction. For almost every continued fraction with independent, identically distributed digits of full support on {1,…,N}, N ≥ 2, translation by any reduced rational of denominator h multiplies the Lagrange constant by h², simultaneously for all such translations. The same argument attains the determinant bound for every primitive integral linear fractional transformation.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25510053](https://doi.org/10.5281/zenodo.25510053)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25510052](https://doi.org/10.5281/zenodo.25510052)
 - License: CC-BY-4.0
 - Version: 2
 - Mathesis record: [gravgaard-lee-2026-conjecture-2-8](https://mathesis-omega-research.apps.chrono-ai.fun/papers/gravgaard-lee-2026-conjecture-2-8?version=2)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Sharp translation bounds and the Simmons–Weiss criterion for Gravgaard and Lee’s mixed sumset conjecture. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/gravgaard-lee-2026-conjecture-2-8?version=2
+Haobo Ma, Wenlin Zhang (2026). Sharp translation bounds and the Simmons–Weiss criterion for Gravgaard and Lee’s mixed sumset conjecture. Mathesis, version 2. https://doi.org/10.5281/zenodo.25510053
 
 ## Statement progress
 
