@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 69564,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "c40a701048ad393791b73bbdf25b0dabef66d284e46062feaccc94f6e3d65f79",
+      "sha256": "c40a701048ad393791b73bbdf25b0dabef66d284e46062feaccc94f6e3d65f79"
+    },
+    "source": {
+      "bytes": 6662,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "b8eec3b1a7f3c0a37e6dae954b8e0a5a29dbc7e696794afb52e7739e19f1975a",
+      "sha256": "b8eec3b1a7f3c0a37e6dae954b8e0a5a29dbc7e696794afb52e7739e19f1975a"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "Simmons and Weiss (2016, Example 9.2, p. 32 of arXiv:1611.05899v1) imply that Gravgaard and Lee’s mixed sumset (Conjecture 2.8, §2.1, p. 9 of arXiv:2506.12513v2) covers exactly the irrational residues modulo one. We quantify the rational obstruction. For almost every continued fraction with independent, identically distributed digits of full support on {1,…,N}, N ≥ 2, translation by any reduced rational of denominator h multiplies the Lagrange constant by h², simultaneously for all such translations. The same argument attains the determinant bound for every primitive integral linear fractional transformation.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 2,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "4180091953eec0634b66744bd54bc841433bfea5",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/4180091953eec0634b66744bd54bc841433bfea5/D5/S1/Depth/ContinuedFractions/GravgaardLeeZeroResidue.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 69564,
+      "sha256": "c40a701048ad393791b73bbdf25b0dabef66d284e46062feaccc94f6e3d65f79",
+      "url": "/api/v1/collected-papers/gravgaard-lee-2026-conjecture-2-8/files/pdf?version=2"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-22T02:08:18.722753358Z",
+    "record": "gravgaard-lee-2026-conjecture-2-8",
+    "repository_name": "10.5281-zenodo.25510052-sharp-translation-bounds-and-the-simmons-weiss-criterion-for-gravgaard-and",
+    "source": {
+      "bytes": 6662,
+      "sha256": "b8eec3b1a7f3c0a37e6dae954b8e0a5a29dbc7e696794afb52e7739e19f1975a",
+      "url": "/api/v1/collected-papers/gravgaard-lee-2026-conjecture-2-8/files/source?version=2"
+    },
+    "title": "Sharp translation bounds and the Simmons–Weiss criterion for Gravgaard and Lee’s mixed sumset conjecture",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-22T02:08:18.722753358Z",
+        "revision": "2",
+        "version": 2,
+        "version_label": null
+      }
+    ],
+    "work": "gravgaard-lee-2026-conjecture-2-8"
+  }
+}

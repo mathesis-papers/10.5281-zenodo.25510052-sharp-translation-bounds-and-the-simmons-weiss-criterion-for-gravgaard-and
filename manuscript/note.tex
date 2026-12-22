@@ -1,0 +1,228 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Sharp translation bounds and the Simmons--Weiss criterion for Gravgaard and Lee's mixed sumset conjecture},pdfauthor={Haobo Ma, Wenlin Zhang},pdfsubject={Continued fractions; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\R}{\mathbb R}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\BA}{\mathrm{BA}}
+\newcommand{\pin}{https://github.com/the-omega-institute/trureturing/blob/4180091953eec0634b66744bd54bc841433bfea5/D5/S1/Depth/ContinuedFractions/GravgaardLeeZeroResidue.lean}
+\title{Sharp translation bounds and the Simmons--Weiss criterion for Gravgaard and Lee's mixed sumset conjecture}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{20 December 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Simmons and Weiss (2016, Example~9.2, p.~32 of arXiv:1611.05899v1)
+imply that Gravgaard and Lee's mixed sumset (Conjecture~2.8,
+\S2.1, p.~9 of arXiv:2506.12513v2) covers exactly the irrational
+residues modulo one.
+We quantify the rational obstruction. For almost every continued fraction
+with independent, identically distributed digits of full support on
+$\{1,\ldots,N\}$, $N\ge2$, translation by any reduced rational of denominator
+$h$ multiplies the Lagrange constant by $h^2$, simultaneously for all such
+translations. The same argument attains the determinant bound for every
+primitive integral linear fractional transformation.
+\end{abstract}
+
+\section{Which sums occur?}
+Write $F_{\le k}$ for the set of infinite regular continued fractions
+$[0;a_1,a_2,\ldots]$ with $1\le a_j\le k$ for every $j$. Put
+$B=\bigcup_{k\ge1} F_{\le k}$ and $C=[0,1]\setminus B$.
+Gravgaard and Lee~\cite[\S2.1, p.~9]{gl} state
+\[
+ \text{``Conjecture 2.8.}\quad
+ \bigcup_{k\in\mathbb N} F_{\le k}+
+ [0,1]\setminus\bigcup_{k\in\mathbb N} F_{\le k}
+ \equiv\R\bmod 1.\text{''}
+\]
+The second summand is $C$, including both endpoints. Congruence
+means equality after adding $\Z$ to both sets~\cite[p.~2]{gl}.
+Zero already fails. In fact, the translation laws of Simmons and
+Weiss~\cite[Example~9.2]{sw} determine the sum even before reduction
+modulo one. The Davis collection~\cite[paragraph before \S1]{davis}
+also points out their application to irrational targets.
+
+\begin{theorem}\label{exact}
+Let $B$ consist of the irrationals in $(0,1)$ with bounded regular
+continued-fraction digits and let $C=[0,1]\setminus B$. Then
+\[
+ B+C=(0,2)\setminus\Q,\qquad B+C+\Z=\R\setminus\Q.
+\]
+\end{theorem}
+
+\begin{proof}
+Write $\BA$ for the badly approximable reals, those $x$ for which
+$|x-p/q|\ge c/q^2$ for some $c>0$ and all integers $p,q$ with $q>0$.
+The bounded-digit criterion~\cite[Theorem~1.4, p.~6]{brv} gives
+$B=\BA\cap[0,1]$. For $r=a/b\in\Q$ with $b>0$ and $x\in\BA$,
+\[
+ \left|r-x-\frac pq\right|
+ =\left|x-\frac{aq-bp}{bq}\right|\ge\frac{c}{b^2q^2}.
+\]
+Thus rational translations and negation preserve $\BA$, and $r-x$
+cannot lie in $C$. Also $B\subset(0,1)$, so all sums lie in $(0,2)$.
+
+Let $t\in(0,2)$ be irrational. Choose $z=[0;a_1,a_2,\ldots]$ with
+independent fair digits $1,2$. By Simmons and Weiss~\cite[Example~9.2,
+p.~32, and Theorem~9.6, p.~34]{sw}, the Bernoulli measure on
+$F_{\le 2}-t$ gives $\BA$ measure zero. The shift $-t$ is irrational
+and both digits have positive probability. Fix such a $z$ with
+$z-t\notin\BA$. Choose $s\in\Q$ so that
+\[
+ \max(0,t-1)<x=z+s<\min(1,t).
+\]
+The interval is nonempty and rational translates of $z$ are dense.
+Now $x\in B$ and $t-x\in(0,1)\setminus\BA\subset C$. This proves
+the first equality. Integer translates give the second.
+\end{proof}
+
+\section{Sharpness at rational shifts}
+For irrational $x$, let $L(x)=\limsup_{q\to\infty}(q\|qx\|)^{-1}$,
+where $\|u\|$ denotes distance to the nearest integer and $q$ runs
+over positive integers. Finiteness of $L(x)$ characterizes $\BA$
+among irrationals. Cusick and Mend\`es France~\cite[Theorem~1 and Lemma~2]{cm}
+and Lagarias and Shallit~\cite[Theorem~3.2, p.~273]{ls} give the sharp
+upper bound $D L(x)$ for transformations of absolute determinant $D$.
+Their maximum allows the transformation to depend on $x$. We show that
+almost surely every primitive transformation realizes that maximum.
+
+\begin{theorem}\label{sharp}
+Let $N\ge2$ be an integer and $x=[0;a_1,a_2,\ldots]$ have independent,
+identically distributed digits with support $\{1,\ldots,N\}$. With
+probability one, for every integral matrix
+$M=\left(\begin{smallmatrix}a&b\\c&d\end{smallmatrix}\right)$
+with $\gcd(a,b,c,d)=1$ and $D=|ad-bc|>0$,
+\[
+ L\left(\frac{ax+b}{cx+d}\right)=D L(x),\qquad
+ L(u)=\limsup_{q\to\infty}\frac{1}{q\,\mathrm{dist}(qu,\Z)}.
+\]
+In particular $L(r-x)=h^2 L(x)=L(x+r)$ for every reduced rational
+$r=k/h$ with $h>0$.
+\end{theorem}
+
+\begin{proof}
+Write $p_n/q_n=[0;a_1,\ldots,a_n]$ in lowest terms. With
+$T_j=\left(\begin{smallmatrix}0&1\\1&j\end{smallmatrix}\right)$, the
+standard convergent identities give
+\[
+ P_n=T_{a_1}\cdots T_{a_n}
+ =\begin{pmatrix}p_{n-1}&p_n\\q_{n-1}&q_n\end{pmatrix},\qquad
+ \lambda_n=\frac{1}{q_n|q_n x-p_n|}
+ =[a_{n+1};a_{n+2},\ldots]+[0;a_n,\ldots,a_1].
+\]
+Here $p_0/q_0=0/1$. By the continued-fraction formula for the Lagrange
+constant~\cite[(2), p.~287]{cm}, $L(x)=\limsup_n\lambda_n$.
+
+\paragraph{Prescribing a congruence and nearby digits.}
+Fix a modulus $m\ge2$. Modulo $m$ the products of the $T_j$ form
+a finite group $G$, since each generator has finite order.
+It contains the reductions of all unimodular integer matrices.
+Indeed $T_1^{-1}T_2$ and $T_2T_1^{-1}$ are the unit upper and lower
+shears. They generate $\mathrm{SL}_2(\Z)$ by the Euclidean algorithm,
+and $T_1$ has determinant $-1$.
+
+Fix $H\in G$ and words $u,v$ of length $\ell\ge1$ on the digit alphabet.
+Almost surely there are infinitely many cuts after digit $n$ at which
+$P_n\equiv H\pmod m$, the preceding $\ell$ digits are $u$ in order and
+the following $\ell$ digits are $v$. Indeed, from a current product $S$
+choose a word $w$ with product $S^{-1}H T_u^{-1}$ in $G$, where $T_u$
+is the ordered product for $u$. Reading $wuv$ gives the required cut.
+There are finitely many $S$, so the chosen words $wuv$ have bounded
+length $K$ and probability at least some $\epsilon>0$. In successive
+blocks of length $K$, the conditional chance of starting with the
+prescribed word is at least $\epsilon$. The chance of missing it for
+$j$ blocks is at most $(1-\epsilon)^j$. Applying this after every block
+proves the assertion. Countable intersection permits all choices at once.
+
+Thus for each $H$ we may approach $L(x)$ along cuts with $P_n\equiv H$.
+Indeed, for each $\ell$ copy the two length-$\ell$ words around a cut
+$n>\ell$ with $|\lambda_n-L(x)|<1/\ell$ at an arbitrarily late cut of
+the required class. Both terms in the formula for $\lambda_n$ change by
+$o(1)$ as $\ell\to\infty$ because continued fractions sharing $\ell$ initial
+digits lie in an interval of length at most the inverse square of their
+common convergent denominator, which grows at least as fast as the
+Fibonacci numbers.
+
+\paragraph{Cancellation in the denominator.}
+Fix $M$ as in the theorem and write $y=(ax+b)/(cx+d)$. By~\cite[Theorem~3.2]{ls},
+$L(y)\le D L(x)$. For $D>1$, the Smith normal
+form gives unimodular matrices $U,V$ with $UMV=\operatorname{diag}(1,D)$,
+since the entries of $M$ have gcd one. Take $m=D$ and $H=V\bmod D$.
+Along the cuts just obtained, $M(p_n,q_n)^{\mathsf T}$ is divisible by
+$D$ because the second column of $MV$ is. For $D=1$ any sequence of
+cuts approaching the limsup works.
+
+Put $(P,Q)^{\mathsf T}=M(p_n,q_n)^{\mathsf T}/D$. These are integers,
+$|Q|\to\infty$ since $cx+d\ne0$, and direct subtraction gives
+\[
+ |Q|\,|Qy-P|
+ =\frac{|c p_n/q_n+d|}{D\,|cx+d|}\,q_n|q_n x-p_n|
+ \longrightarrow\frac{1}{D L(x)}.
+\]
+Taking nearest integers can only decrease the error. This gives the
+reverse inequality. For $r=k/h$, use the primitive matrices with rows
+$(\pm h,k)$ and $(0,h)$.
+\end{proof}
+
+\paragraph{Formal scope.}
+In the \href{\pin}{Lean source},
+\texttt{GravgaardLeeZeroResidue.result} proves the negation of
+\texttt{claim}, the coverage assertion with bounded expansions defined
+as limits of finite truncations. Its witness is zero. The exact sumset
+and simultaneous equalities are the written arguments above.
+
+\begin{thebibliography}{9}
+\bibitem{gl} M. Gravgaard and Y.~W. Lee,
+\emph{Decomposition of real numbers into sums of L\"uroth sets},
+Int. J. Number Theory \textbf{22} (2026), 1931--1968.
+\href{https://doi.org/10.1142/S1793042126500958}{doi:10.1142/S1793042126500958}.
+Locators follow \href{https://arxiv.org/pdf/2506.12513v2}{arXiv:2506.12513v2}.
+
+\bibitem{sw} D. Simmons and B. Weiss,
+\emph{Random walks on homogeneous spaces and Diophantine approximation on fractals},
+Invent. Math. \textbf{216} (2019), 337--394.
+\href{https://doi.org/10.1007/s00222-019-00856-7}{doi:10.1007/s00222-019-00856-7}.
+Locators follow \href{https://arxiv.org/pdf/1611.05899v1}{arXiv:1611.05899v1} (2016).
+
+\bibitem{davis} \emph{The natural Hausdorff measure of irrationally translated
+bounded continued fractions}, in \emph{Solved conjectures in combinatorics and
+number theory}, curated by Cinna Davis and GPT-6.2 Astra,
+\href{https://github.com/1337isnot1337/solved-conjectures/blob/40b076c0d946177abfc66d8895caaac3cea5ca7b/results/simmons-weiss-hausdorff/PROOF.md}{24 November 2026}.
+
+\bibitem{brv} V. Beresnevich, F. Ram\'irez and S. Velani,
+\emph{Metric Diophantine approximation: aspects of recent work},
+\href{https://arxiv.org/pdf/1601.01948v1}{arXiv:1601.01948v1} (2016).
+
+\bibitem{cm} T.~W. Cusick and M. Mend\`es France,
+\emph{The Lagrange spectrum of a set},
+Acta Arith. \textbf{34} (1979), 287--293.
+\href{https://doi.org/10.4064/aa-34-4-287-293}{doi:10.4064/aa-34-4-287-293}.
+
+\bibitem{ls} J.~C. Lagarias and J.~O. Shallit,
+\emph{Linear Fractional Transformations of Continued Fractions with Bounded Partial Quotients},
+J. Th\'eor. Nombres Bordeaux \textbf{9} (1997), 267--279.
+\href{https://doi.org/10.5802/jtnb.202}{doi:10.5802/jtnb.202}.
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under \href{https://creativecommons.org/licenses/by/4.0/}{Creative Commons Attribution 4.0 International (CC BY 4.0)}.
+\end{document}

@@ -1,0 +1,23 @@
+{
+  "id": "gravgaard-lee-2026-conjecture-2-8",
+  "revision": 2,
+  "problem_ids": [
+    "gravgaard-lee-2026-conjecture-2-8"
+  ],
+  "topic": "Conjecture 2.8 in Gravgaard and Lee on the sum of the bounded-digit continued-fraction set and its unit-interval complement modulo one",
+  "title": "Sharp translation bounds and the Simmons–Weiss criterion for Gravgaard and Lee’s mixed sumset conjecture",
+  "creators": [
+    {
+      "name": "Haobo Ma",
+      "affiliation": "ChronoAI Pte Ltd, Singapore"
+    },
+    {
+      "name": "Wenlin Zhang",
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"
+    }
+  ],
+  "abstract": "Simmons and Weiss (2016, Example 9.2, p. 32 of arXiv:1611.05899v1) imply that Gravgaard and Lee’s mixed sumset (Conjecture 2.8, §2.1, p. 9 of arXiv:2506.12513v2) covers exactly the irrational residues modulo one. We quantify the rational obstruction. For almost every continued fraction with independent, identically distributed digits of full support on {1,…,N}, N ≥ 2, translation by any reduced rational of denominator h multiplies the Lagrange constant by h², simultaneously for all such translations. The same argument attains the determinant bound for every primitive integral linear fractional transformation.",
+  "summary": "The written proof deduces the exact sumset (0,2) ∖ ℚ from Simmons and Weiss and establishes simultaneous attainment of the determinant bound for Bernoulli digits. GravgaardLeeZeroResidue.result proves the failure of universal coverage using residue zero.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/4180091953eec0634b66744bd54bc841433bfea5/D5/S1/Depth/ContinuedFractions/GravgaardLeeZeroResidue.lean"
+}
